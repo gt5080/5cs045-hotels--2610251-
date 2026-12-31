@@ -1,0 +1,19 @@
+body {
+    background: lightgray;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: red;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
